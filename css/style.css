@@ -240,6 +240,58 @@ a {
     box-shadow: var(--shadow-card);
 }
 
+.profile-avatar {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid rgba(148, 163, 184, 0.35);
+    background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.6) 0, transparent 55%),
+        rgba(15, 23, 42, 0.9);
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.9);
+    margin: 0 0 1rem;
+}
+
+.profile-avatar img {
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+    display: block;
+    margin: 0.4rem auto 0.2rem;
+}
+
+.profile-icons {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+}
+
+.profile-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.5) 0, transparent 55%),
+        rgba(15, 23, 42, 0.95);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.14s ease-out, box-shadow 0.14s ease-out, border-color 0.14s ease-out,
+        background 0.14s ease-out;
+}
+
+.profile-icon img {
+    width: 1.1rem;
+    height: 1.1rem;
+}
+
+.profile-icon:hover {
+    transform: translateY(-1px);
+    border-color: rgba(129, 140, 248, 0.9);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.6);
+}
+
 .hero-tag {
     font-size: 0.8rem;
     text-transform: uppercase;
